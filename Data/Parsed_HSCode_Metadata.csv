@@ -1,0 +1,65 @@
+﻿HSCode,Country,Role,Product
+240110,Korea,Import,Tobacco and tobacco products
+240110,Korea,Import,"Farm-product raw materials, nec"
+850410,Korea,Import,Electrical apparatus and equipment
+850410,Korea,Import,"Electronic parts and equipment, nec"
+850410,Korea,Import,Transformers and auto-transformers
+850421,Korea,Import,Electrical apparatus and equipment
+850421,Korea,Import,"Electronic parts and equipment, nec"
+850421,Korea,Import,Transformers and auto-transformers
+850422,Korea,Import,Electrical apparatus and equipment
+850422,Korea,Import,"Electronic parts and equipment, nec"
+850422,Korea,Import,Transformers and auto-transformers
+850423,Korea,Import,Electrical apparatus and equipment
+850423,Korea,Import,"Electronic parts and equipment, nec"
+850423,Korea,Import,Transformers and auto-transformers
+850431,Korea,Import,Electrical apparatus and equipment
+850431,Korea,Import,Electronic coils and transformers
+850431,Korea,Import,"Electronic parts and equipment, nec"
+850431,Korea,Import,Transformers and auto-transformers
+850440,Korea,Import,Electrical apparatus and equipment
+850440,Korea,Import,"Electronic components, nspf"
+850440,Korea,Import,"Electronic parts and equipment, nec"
+850440,Korea,Import,Transformers and auto-transformers
+850490,Korea,Import,"Electronic parts and equipment, nec"
+850490,Korea,Import,Porcelain electrical and electronic supplies
+850490,Korea,Import,Spare parts and accessories for electric rotary machines and converters
+850490,Korea,Import,Transformers and auto-transformers
+850511,Korea,Import,Permanent magnets
+850511,Korea,Import,Solenoids
+850520,Korea,Import,Permanent magnets
+850520,Korea,Import,"Relays and industrial controls, and parts, nspf"
+850520,Korea,Import,Solenoids
+880110,Korea,Import,Transportation equipment and supplies
+240110,World,Export,Tobacco and tobacco products
+240110,World,Export,"Farm-product raw materials, nec"
+850410,World,Export,Electrical apparatus and equipment
+850410,World,Export,"Electronic parts and equipment, nec"
+850410,World,Export,Transformers and auto-transformers
+850421,World,Export,Electrical apparatus and equipment
+850421,World,Export,"Electronic parts and equipment, nec"
+850421,World,Export,Transformers and auto-transformers
+850422,World,Export,Electrical apparatus and equipment
+850422,World,Export,"Electronic parts and equipment, nec"
+850422,World,Export,Transformers and auto-transformers
+850423,World,Export,Electrical apparatus and equipment
+850423,World,Export,"Electronic parts and equipment, nec"
+850423,World,Export,Transformers and auto-transformers
+850431,World,Export,Electrical apparatus and equipment
+850431,World,Export,Electronic coils and transformers
+850431,World,Export,"Electronic parts and equipment, nec"
+850431,World,Export,Transformers and auto-transformers
+850440,World,Export,Electrical apparatus and equipment
+850440,World,Export,"Electronic components, nspf"
+850440,World,Export,"Electronic parts and equipment, nec"
+850440,World,Export,Transformers and auto-transformers
+850490,World,Export,"Electronic parts and equipment, nec"
+850490,World,Export,Porcelain electrical and electronic supplies
+850490,World,Export,Spare parts and accessories for electric rotary machines and converters
+850490,World,Export,Transformers and auto-transformers
+850511,World,Export,Permanent magnets
+850511,World,Export,Solenoids
+850520,World,Export,Permanent magnets
+850520,World,Export,"Relays and industrial controls, and parts, nspf"
+850520,World,Export,Solenoids
+880110,World,Export,Transportation equipment and supplies
